@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "version": "0.0.1"
+  },
+  "cli": {
+    "supress-warnings": false
+  },
+  "database_modes": {
+    "mTHP_mode": ["enabled", "disabled"],
+    "NUMA_mode": ["enabled", "disabled"],
+    "SHP_mode": {
+      "options": ["enabled", "disabled"],
+      "nr_overcommit_hugepages": ["enabled", "disabled"]
+    }
+  },
+  "memory_management": {
+    "memory_limits": {
+      "maximum_memory_size": "16GB",
+      "maximum_disk_size": "256GB",
+      "maximum_page_size": "4MB",
+      "minimum_page_size": "4KB"
+    },
+    "memory_policies": {
+      "memory_allocation_policy": "first_fit",
+      "memory_eviction_policy": "LRU"
+    }
+  }
+}

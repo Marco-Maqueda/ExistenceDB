@@ -1,0 +1,12 @@
+# 'others' folder
+zz
+
+# .folders and files
+.vscode/
+.Trash-1000/
+
+# Project specific
+src/generated/
+
+# python specific
+__pycache__
